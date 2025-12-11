@@ -1,0 +1,15 @@
+.line-through {
+  text-decoration: line-through;
+}
+
+.appearance-none {
+  appearance: none;
+}
+
+.checked\:bg-primary:checked {
+  background-color: var(--primary);
+}
+
+.checked\:border-primary:checked {
+  border-color: var(--primary);
+}
